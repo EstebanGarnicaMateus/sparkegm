@@ -1,0 +1,5 @@
+{
+  "name": "Spark Edu",
+  "description": "An interactive web platform for learning mathematics and geometry, inspired by Brilliant.org. It features micro-lessons, animations, and guided problem-solving for students aged 10-17.",
+  "requestFramePermissions": []
+}
